@@ -1,0 +1,391 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\GameObject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\GameObject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Goal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Goal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Floor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Floor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Wall.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Wall.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Point.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Point.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Obstacle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Obstacle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\MoveState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\MoveState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Menu.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Menu.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Map.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Map.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Goal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Goal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\floor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\floor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\box.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\box.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Map.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Map.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Obstacle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Obstacle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\map1.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\map1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Box.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9B5DEF4-5136-4B87-B2C6-EBC8EEC4B305}|SOKOBAN\\SOKOBAN.vcxproj|solutionrelative:SOKOBAN\\Box.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 369,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameObject.cpp",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\GameObject.cpp",
+              "RelativeDocumentMoniker": "SOKOBAN\\GameObject.cpp",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\GameObject.cpp",
+              "RelativeToolTip": "SOKOBAN\\GameObject.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T04:26:27.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Wall.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Wall.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\Wall.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Wall.h",
+              "RelativeToolTip": "SOKOBAN\\Wall.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T05:31:54.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Point.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Point.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\Point.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Point.h",
+              "RelativeToolTip": "SOKOBAN\\Point.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T05:31:52.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Player.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Player.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\Player.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Player.h",
+              "RelativeToolTip": "SOKOBAN\\Player.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T05:31:52.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Goal.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Goal.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\Goal.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Goal.h",
+              "RelativeToolTip": "SOKOBAN\\Goal.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T04:47:02.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GameObject.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\GameObject.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\GameObject.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\GameObject.h",
+              "RelativeToolTip": "SOKOBAN\\GameObject.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T05:03:15.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Map.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Map.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\Map.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Map.h",
+              "RelativeToolTip": "SOKOBAN\\Map.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T04:48:44.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Menu.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Menu.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\Menu.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Menu.h",
+              "RelativeToolTip": "SOKOBAN\\Menu.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T04:48:43.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Floor.cpp",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Floor.cpp",
+              "RelativeDocumentMoniker": "SOKOBAN\\Floor.cpp",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Floor.cpp",
+              "RelativeToolTip": "SOKOBAN\\Floor.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T04:24:37.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Game.cpp",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Game.cpp",
+              "RelativeDocumentMoniker": "SOKOBAN\\Game.cpp",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Game.cpp",
+              "RelativeToolTip": "SOKOBAN\\Game.cpp",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAADcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T04:24:39.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Goal.cpp",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Goal.cpp",
+              "RelativeDocumentMoniker": "SOKOBAN\\Goal.cpp",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Goal.cpp",
+              "RelativeToolTip": "SOKOBAN\\Goal.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T04:47:24.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Game.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Game.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\Game.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Game.h",
+              "RelativeToolTip": "SOKOBAN\\Game.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T05:20:05.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "floor.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\floor.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\floor.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\floor.h",
+              "RelativeToolTip": "SOKOBAN\\floor.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T04:24:32.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "box.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\box.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\box.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\box.h",
+              "RelativeToolTip": "SOKOBAN\\box.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T05:31:28.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Menu.cpp",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Menu.cpp",
+              "RelativeDocumentMoniker": "SOKOBAN\\Menu.cpp",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Menu.cpp",
+              "RelativeToolTip": "SOKOBAN\\Menu.cpp",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T04:26:30.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\main.cpp",
+              "RelativeDocumentMoniker": "SOKOBAN\\main.cpp",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\main.cpp",
+              "RelativeToolTip": "SOKOBAN\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T04:26:16.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MoveState.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\MoveState.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\MoveState.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\MoveState.h",
+              "RelativeToolTip": "SOKOBAN\\MoveState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T05:11:25.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Obstacle.h",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Obstacle.h",
+              "RelativeDocumentMoniker": "SOKOBAN\\Obstacle.h",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Obstacle.h",
+              "RelativeToolTip": "SOKOBAN\\Obstacle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-05T04:47:47.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Obstacle.cpp",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Obstacle.cpp",
+              "RelativeDocumentMoniker": "SOKOBAN\\Obstacle.cpp",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Obstacle.cpp",
+              "RelativeToolTip": "SOKOBAN\\Obstacle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T04:48:22.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Map.cpp",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Map.cpp",
+              "RelativeDocumentMoniker": "SOKOBAN\\Map.cpp",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Map.cpp",
+              "RelativeToolTip": "SOKOBAN\\Map.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T04:26:31.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "map1.txt",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\map1.txt",
+              "RelativeDocumentMoniker": "SOKOBAN\\map1.txt",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\map1.txt",
+              "RelativeToolTip": "SOKOBAN\\map1.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-05T04:56:16.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Box.cpp",
+              "DocumentMoniker": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Box.cpp",
+              "RelativeDocumentMoniker": "SOKOBAN\\Box.cpp",
+              "ToolTip": "D:\\PBL2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\Box.cpp",
+              "RelativeToolTip": "SOKOBAN\\Box.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T04:24:36.536Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 31,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

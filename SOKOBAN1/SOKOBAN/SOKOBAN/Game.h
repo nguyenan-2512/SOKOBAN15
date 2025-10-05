@@ -17,8 +17,8 @@ private:
     Menu menu;
     Map* currentMap;
     GameState gameState;
-    sf::Music backgroundMusic; // Nh?c n?n
-    sf::SoundBuffer moveSoundBuffer; // Âm thanh di chuy?n
+    sf::Music backgroundMusic; 
+    sf::SoundBuffer moveSoundBuffer; 
     sf::Sound moveSound;
 
 public:

@@ -49,6 +49,15 @@ void Game::handleEvents() {
                     menu.setState(MenuState::MENU);
                     cleanupGame();
                 }
+
+                // XU LY PHIM U DE UNDO
+                else if (event.key.code == sf::Keyboard::U) {
+                    if (currentMap) {
+                        currentMap->undo();
+                        cout << "Undo! Con lai " << currentMap->getMoveCount() << " nuoc di." << endl;
+                    }
+                }
+
                 else if (currentMap) {
                     bool moved = false;
                     if (event.key.code == sf::Keyboard::Up || event.key.code == sf::Keyboard::W) {
